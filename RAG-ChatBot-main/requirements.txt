@@ -1,0 +1,14 @@
+langchain
+pypdf
+sentence-transformers
+openai
+chromadb>=1.3.7
+langchain_community
+streamlit_chat
+python-dotenv
+langchain_openai
+langchain_google_genai
+langchain_groq
+llamaapi
+langchain_experimental
+docx2txt
